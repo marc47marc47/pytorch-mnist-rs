@@ -1,0 +1,8 @@
+/target
+/data
+/models
+/quick_test_results
+/results
+*swp
+/test_results
+/tmp
